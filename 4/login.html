@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form  onsubmit="checkLogin(event)">
+    <input type="text" placeholder="enter user Name" name="usr" /><br /><br />
+    <input type="password" placeholder="enter user password" name="pass" /><br /><br />
+    <input type="submit" value="login" />
+    </form>
+    <script>
+        function checkLogin(event){
+            var user = location.href.split("?")[1].split("&")[0].split("=")[1];
+            var password =location.href.split("?")[1].split("&")[1].split("=")[1];
+            if (user === "ali" && password === "123") {
+                var ref = window.open("server.html", "child", "width=500,height=300");
+            } else {
+                var ref  = window.open("error.html", "child", "width=500,height=300");
+            }
+    }
+
+    </script>
+</body>
+</html>

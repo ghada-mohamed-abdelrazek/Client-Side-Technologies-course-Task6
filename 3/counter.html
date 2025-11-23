@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>counter</title>
+    <style>
+        
+    </style>
+</head>
+<body>
+    <script> 
+        var num = 0 ;
+        setInterval(function () {
+            document.title =  num;
+            document.write(`<div style="
+            padding:1px red;
+            outline:5px solid red;
+            border:2px solid red;
+            margin:5px;
+            width:30px;
+            height:30px;
+            text-align:center;">${num}</div>`);
+            num++;
+        },1000)
+
+    </script>
+</body>
+</html>

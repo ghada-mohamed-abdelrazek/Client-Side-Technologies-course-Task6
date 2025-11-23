@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var text = "Welcome To Js";
+        var char = text.split("")
+        var i = 0
+        var interval = setInterval(function(){
+            document.body.innerHTML += char[i];
+            i++;
+            if (i === char.length){
+                clearInterval(interval); 
+                window.close();
+            }
+        } ,150)
+    </script>
+</body>
+</html>
